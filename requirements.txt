@@ -1,4 +1,4 @@
-mediapipe==0.10.11
+mediapipe==0.10.35
 opencv-python-headless
 scikit-learn
 streamlit
@@ -7,4 +7,4 @@ pandas
 pyttsx3
 seaborn
 matplotlib
-protobuf==3.20.3
+protobuf
